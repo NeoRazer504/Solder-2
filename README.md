@@ -1,4 +1,5 @@
 This PCB was made to fix the mistake of my very first solder PCB which was that since photoresistors have a lower resistance at a higher brightness, the board made the LED go at a higher brightness. To fix this I used a voltage divider combined with a transistor to limit the current traveling through the led when the resistance of the photoresistor was lower. In addition to this I added 2 other buttons with 2 other features. One of them was enabling the LED at a constant brightness which wasn't affected by any other factor. I did this by using another transistor as a another gate alongside the already existing voltage divider. The last feature is the 555 timer which I wired in astable mode to create a blinking LED.
+
 <img width="532" height="545" alt="image" src="https://github.com/user-attachments/assets/196a7ad2-b1e5-4c0e-ab8e-c6410f499707" />
 <img width="909" height="486" alt="image" src="https://github.com/user-attachments/assets/64148e97-7c95-4308-b03e-2159715cbb4c" />
 <img width="1231" height="1201" alt="image" src="https://github.com/user-attachments/assets/7f96853d-e121-43e1-ab05-5234a8184e20" />
